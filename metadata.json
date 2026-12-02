@@ -1,0 +1,11 @@
+{
+  "name": "Remix: Diya - AI Voice Assistant",
+  "description": "A radiant, witty, and intelligent Indian female AI voice assistant with an interactive anime character avatar that blinks, speaks, blushes, and reacts dynamically to conversations.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
